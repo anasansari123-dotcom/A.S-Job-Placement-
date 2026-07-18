@@ -1,0 +1,50 @@
+import {
+  BadgeIndianRupee,
+  BookOpen,
+  Briefcase,
+  Building2,
+  CalendarCheck,
+  FileCheck,
+  Globe2,
+  GraduationCap,
+  HeartHandshake,
+  Home,
+  Hotel,
+  Moon,
+  Palmtree,
+  Plane,
+  ShieldCheck,
+  Stamp,
+  Trophy,
+  Users,
+  Wallet,
+  Zap,
+  type LucideIcon,
+} from "lucide-react";
+
+const ICONS: Record<string, LucideIcon> = {
+  Users,
+  Zap,
+  BadgeIndianRupee,
+  ShieldCheck,
+  Wallet,
+  HeartHandshake,
+  Trophy,
+  Plane,
+  Stamp,
+  BookOpen,
+  Briefcase,
+  Home,
+  Palmtree,
+  GraduationCap,
+  Building2,
+  Hotel,
+  FileCheck,
+  Globe2,
+  Moon,
+  CalendarCheck,
+};
+
+export function getIcon(name: string): LucideIcon {
+  return ICONS[name] || Globe2;
+}

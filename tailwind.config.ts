@@ -60,7 +60,7 @@ const config: Config = {
         "navy-gradient":
           "linear-gradient(135deg, #0B1F4D 0%, #1A3A7A 50%, #0B1F4D 100%)",
         "hero-overlay":
-          "linear-gradient(135deg, rgba(11,31,77,0.92) 0%, rgba(11,31,77,0.75) 50%, rgba(11,31,77,0.88) 100%)",
+          "linear-gradient(105deg, rgba(7,16,40,0.55) 0%, rgba(11,31,77,0.28) 48%, rgba(11,31,77,0.18) 100%)",
       },
       animation: {
         float: "float 6s ease-in-out infinite",

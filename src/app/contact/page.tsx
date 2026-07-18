@@ -8,6 +8,7 @@ import { Card } from "@/components/ui/Card";
 import { Container } from "@/components/ui/Container";
 import { Input, Textarea } from "@/components/ui/Input";
 import { SITE } from "@/lib/constants";
+import { OFFICE_IMAGES } from "@/lib/office";
 import { contactSchema, type ContactFormValues } from "@/lib/validations";
 import { telLink, whatsappLink } from "@/lib/utils";
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -22,6 +23,7 @@ import {
   Phone,
   Youtube,
 } from "lucide-react";
+import Image from "next/image";
 import { useForm } from "react-hook-form";
 import toast from "react-hot-toast";
 
@@ -188,7 +190,35 @@ export default function ContactPage() {
             </FadeIn>
           </div>
 
-          <FadeIn className="mt-10 overflow-hidden rounded-3xl border border-navy/10 shadow-soft">
+          <FadeIn className="mt-10">
+            <h2 className="mb-4 font-display text-2xl font-bold text-navy dark:text-white">
+              Find Our Office
+            </h2>
+            <p className="mb-6 max-w-2xl text-sm text-ink/70 dark:text-slate-300">
+              Shop N-11, First Floor, Maple Complex, Ansari Road, Muzaffarnagar
+              — look for the AS Job Placement & Finance board.
+            </p>
+            <div className="grid gap-4 sm:grid-cols-3">
+              {[OFFICE_IMAGES[3], OFFICE_IMAGES[0], OFFICE_IMAGES[1]].map(
+                (img) => (
+                  <div
+                    key={img.src}
+                    className="relative aspect-[4/3] overflow-hidden rounded-2xl"
+                  >
+                    <Image
+                      src={img.src}
+                      alt={img.alt}
+                      fill
+                      className="object-cover"
+                      sizes="(max-width: 640px) 100vw, 33vw"
+                    />
+                  </div>
+                ),
+              )}
+            </div>
+          </FadeIn>
+
+          <FadeIn className="mt-6 overflow-hidden rounded-3xl border border-navy/10 shadow-soft">
             <iframe
               title="AS Job Placement Office Map"
               src={SITE.mapEmbed}

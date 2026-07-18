@@ -19,15 +19,17 @@ export function Hero() {
       {/* Fixed min-heights — 100svh was causing width jitter when mobile chrome resizes */}
       <div className="relative flex w-full min-h-[560px] flex-col justify-center sm:min-h-[640px] md:min-h-[720px] lg:min-h-[800px]">
         <Image
-          src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1920&q=80"
+          src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=2400&q=90"
           alt="Global travel and career opportunities"
           fill
           priority
-          className="object-cover object-[center_30%] sm:object-center"
+          quality={90}
+          className="object-cover object-[center_35%] sm:object-center"
           sizes="100vw"
         />
-        <div className="absolute inset-0 bg-hero-overlay" />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(212,175,55,0.18),transparent_50%)]" />
+        {/* Light overlay — keeps photo clear, text readable on the left */}
+        <div className="absolute inset-0 bg-[linear-gradient(105deg,rgba(7,16,40,0.55)_0%,rgba(11,31,77,0.28)_48%,rgba(11,31,77,0.18)_100%)]" />
+        <div className="absolute inset-0 bg-[linear-gradient(to_top,rgba(7,16,40,0.35)_0%,transparent_40%)]" />
 
         <Container className="relative z-10 w-full max-w-7xl pb-28 pt-24 sm:pb-20 sm:pt-28 md:pb-16">
           <div className="grid w-full items-center gap-8 xl:grid-cols-[minmax(0,1fr)_280px] xl:gap-10">
@@ -35,12 +37,12 @@ export function Hero() {
               <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-gold sm:mb-4 sm:text-sm sm:tracking-[0.25em]">
                 AS Job Placement & Finance
               </p>
-              <h1 className="max-w-full break-words font-display text-[1.75rem] font-bold leading-[1.15] text-white sm:text-4xl md:text-5xl lg:text-6xl xl:text-[3.5rem] xl:leading-[1.15]">
+              <h1 className="max-w-full break-words font-display text-[1.75rem] font-bold leading-[1.15] text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.45)] sm:text-4xl md:text-5xl lg:text-6xl xl:text-[3.5rem] xl:leading-[1.15]">
                 Your Gateway To{" "}
                 <span className="text-gradient-gold">Global Career</span> &
                 Travel Opportunities
               </h1>
-              <p className="mt-4 max-w-2xl text-sm leading-relaxed text-white/80 sm:mt-6 sm:text-base md:text-lg">
+              <p className="mt-4 max-w-2xl text-sm leading-relaxed text-white/90 drop-shadow-sm sm:mt-6 sm:text-base md:text-lg">
                 <span className="sm:hidden">
                   Trusted visa, passport, work permit & overseas placement
                   support — your career, our support.

@@ -49,6 +49,11 @@ export const metadata: Metadata = {
   applicationName: SITE.shortName,
   referrer: "origin-when-cross-origin",
   formatDetection: { telephone: true, email: true, address: true },
+  icons: {
+    icon: [{ url: "/images/logo.png", type: "image/png" }],
+    apple: [{ url: "/images/logo.png", type: "image/png" }],
+    shortcut: "/images/logo.png",
+  },
   openGraph: {
     type: "website",
     locale: "en_IN",

@@ -54,45 +54,39 @@ export const STATS = [
 
 export const WHY_CHOOSE = [
   {
-    title: "Professional Experts",
+    title: "Expert Consultants",
     description:
-      "Experienced immigration consultants guiding you at every step of your journey.",
+      "Local Muzaffarnagar team with clear, step-by-step guidance for every case.",
     icon: "Users",
   },
   {
-    title: "Fast Processing",
+    title: "Faster Turnaround",
     description:
-      "Streamlined documentation and filing for quicker application turnaround.",
+      "Organised documentation and filing so your application moves without delays.",
     icon: "Zap",
   },
   {
-    title: "Transparent Fees",
+    title: "No Hidden Charges",
     description:
-      "Clear pricing with no hidden charges — know exactly what you pay for.",
+      "Honest quotes upfront — you know the fees before you start the process.",
     icon: "BadgeIndianRupee",
   },
   {
-    title: "Reliable Support",
+    title: "End-to-End Support",
     description:
-      "Dedicated support from consultation through approval and travel.",
+      "From first consultation to approval and travel — we stay with you.",
     icon: "ShieldCheck",
   },
   {
-    title: "Affordable Pricing",
+    title: "Budget-Friendly Plans",
     description:
-      "Premium consultancy services designed to fit your budget.",
+      "Quality visa and placement support designed for real family budgets.",
     icon: "Wallet",
   },
   {
-    title: "Customer Satisfaction",
+    title: "Proven Results",
     description:
-      "Thousands of satisfied clients who achieved their global career goals.",
-    icon: "HeartHandshake",
-  },
-  {
-    title: "High Visa Success Rate",
-    description:
-      "Proven track record with a 98% success rate across visa categories.",
+      "98% success rate with thousands of clients placed and travelling abroad.",
     icon: "Trophy",
   },
 ] as const;

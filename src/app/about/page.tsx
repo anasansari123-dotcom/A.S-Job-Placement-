@@ -1,13 +1,14 @@
 import { CTA } from "@/components/home/CTA";
 import { TrustBadges } from "@/components/home/TrustBadges";
+import { AnimatedCounter } from "@/components/shared/AnimatedCounter";
+import { JsonLd } from "@/components/shared/JsonLd";
 import { FadeIn, Stagger, StaggerItem } from "@/components/shared/Motion";
+import { OfficeGallery } from "@/components/shared/OfficeGallery";
 import { PageHero } from "@/components/shared/PageHero";
 import { Card } from "@/components/ui/Card";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { SITE, STATS, TEAM, VALUES } from "@/lib/constants";
-import { AnimatedCounter } from "@/components/shared/AnimatedCounter";
-import { JsonLd } from "@/components/shared/JsonLd";
 import { PAGE_SEO, breadcrumbJsonLd, buildPageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -42,13 +43,35 @@ export default function AboutPage() {
         <Container>
           <div className="grid items-center gap-12 lg:grid-cols-2">
             <FadeIn direction="left">
-              <div className="relative aspect-[4/3] overflow-hidden rounded-3xl">
-                <Image
-                  src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=900&q=80"
-                  alt="AS Job Placement team"
-                  fill
-                  className="object-cover"
-                />
+              <div className="grid grid-cols-2 gap-3">
+                <div className="relative col-span-2 aspect-[16/10] overflow-hidden rounded-3xl">
+                  <Image
+                    src="/images/office/entrance.png"
+                    alt="AS Job Placement office entrance, Muzaffarnagar"
+                    fill
+                    className="object-cover"
+                    sizes="(max-width: 1024px) 100vw, 50vw"
+                    priority
+                  />
+                </div>
+                <div className="relative aspect-[4/3] overflow-hidden rounded-3xl">
+                  <Image
+                    src="/images/office/interior.png"
+                    alt="Inside AS Job Placement consultation office"
+                    fill
+                    className="object-cover"
+                    sizes="25vw"
+                  />
+                </div>
+                <div className="relative aspect-[4/3] overflow-hidden rounded-3xl">
+                  <Image
+                    src="/images/office/maple-complex.png"
+                    alt="Maple Complex, Ansari Road Muzaffarnagar"
+                    fill
+                    className="object-cover object-center"
+                    sizes="25vw"
+                  />
+                </div>
               </div>
             </FadeIn>
             <FadeIn direction="right">
@@ -188,6 +211,7 @@ export default function AboutPage() {
         </Container>
       </section>
 
+      <OfficeGallery />
       <TrustBadges />
       <CTA />
     </>

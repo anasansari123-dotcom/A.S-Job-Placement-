@@ -23,10 +23,10 @@ export function AboutPreview() {
           <FadeIn className="relative overflow-hidden pb-8">
             <div className="relative aspect-[4/5] overflow-hidden rounded-3xl">
               <Image
-                src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=900&q=80"
-                alt="Professional consultation at AS Job Placement"
+                src="/images/office/storefront.png"
+                alt="AS Job Placement & Finance office, Maple Complex Muzaffarnagar"
                 fill
-                className="object-cover"
+                className="object-cover object-[center_35%]"
                 sizes="(max-width: 1024px) 100vw, 50vw"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-navy/60 to-transparent" />

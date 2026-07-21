@@ -5,14 +5,39 @@ config({ path: ".env.local" });
 
 const updates = [
   {
-    slug: "poland",
+    slug: "new-zealand",
     image:
-      "https://images.unsplash.com/photo-1516550893923-42d28e5677af?w=800&q=80",
+      "https://images.unsplash.com/photo-1507699622108-4be3abd695ad?w=800&q=80",
   },
   {
-    slug: "qatar",
+    slug: "spain",
     image:
-      "https://images.unsplash.com/photo-1683194247996-43897678c94c?w=800&q=80",
+      "https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=800&q=80",
+  },
+  {
+    slug: "romania",
+    image:
+      "https://images.unsplash.com/photo-1584646098378-0874589d76b1?w=800&q=80",
+  },
+  {
+    slug: "czech-republic",
+    image:
+      "https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=800&q=80",
+  },
+  {
+    slug: "hungary",
+    image:
+      "https://images.unsplash.com/photo-1605649487212-47bdab064df7?w=800&q=80",
+  },
+  {
+    slug: "denmark",
+    image:
+      "https://images.unsplash.com/photo-1494522358652-f30e61a60313?w=800&q=80",
+  },
+  {
+    slug: "turkey",
+    image:
+      "https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?w=800&q=80",
   },
 ];
 

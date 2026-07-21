@@ -135,16 +135,19 @@ export function Footer() {
             </p>
             <div className="mt-5 flex gap-3">
               {[
-                { icon: Facebook, href: settings.facebook },
-                { icon: Instagram, href: settings.instagram },
-                { icon: Linkedin, href: settings.linkedin },
-                { icon: Youtube, href: settings.youtube },
-              ].map(({ icon: Icon, href }) => (
+                { icon: Facebook, href: settings.facebook, label: "Facebook" },
+                { icon: Instagram, href: settings.instagram, label: "Instagram" },
+                { icon: Linkedin, href: settings.linkedin, label: "LinkedIn" },
+                { icon: Youtube, href: settings.youtube, label: "YouTube" },
+              ]
+                .filter(({ href }) => Boolean(href))
+                .map(({ icon: Icon, href, label }) => (
                 <a
-                  key={href}
+                  key={label}
                   href={href}
                   target="_blank"
                   rel="noopener noreferrer"
+                  aria-label={label}
                   className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-white/80 transition hover:border-gold hover:bg-gold hover:text-navy"
                 >
                   <Icon className="h-4 w-4" />

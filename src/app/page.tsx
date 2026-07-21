@@ -4,6 +4,7 @@ import { Countries } from "@/components/home/Countries";
 import { CTA } from "@/components/home/CTA";
 import { FaqSection } from "@/components/home/FaqPreview";
 import { Hero } from "@/components/home/Hero";
+import { OfficeReel } from "@/components/home/OfficeReel";
 import { ProcessTimeline } from "@/components/home/ProcessTimeline";
 import { ServicesGrid } from "@/components/home/ServicesGrid";
 import { Testimonials } from "@/components/home/Testimonials";
@@ -39,6 +40,7 @@ export default async function HomePage() {
       <Hero />
       <TrustBadges />
       <AboutPreview />
+      <OfficeReel />
       <WhyChooseUs />
       <ServicesGrid services={services} limit={6} />
       <Countries countries={countries} />

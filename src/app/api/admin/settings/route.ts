@@ -12,10 +12,11 @@ const defaults = {
   email: "placementasjob@gmail.com",
   address: "Mapple Complex, Office No.11, Ansari Road, Muzaffarnagar, Uttar Pradesh 251002",
   workingHours: "Mon – Sat: 10:00 AM – 7:00 PM",
-  facebook: "https://facebook.com",
-  instagram: "https://instagram.com",
-  linkedin: "https://linkedin.com",
-  youtube: "https://youtube.com",
+  facebook: "https://www.facebook.com/share/1EeKmsyxB6/",
+  instagram: "https://www.instagram.com/a_s_visa_consultancy",
+  linkedin:
+    "https://www.linkedin.com/in/as-job-placement-visa-advisor-bba686423",
+  youtube: "",
   metaTitle: "AS JOB PLACEMENT & FINANCE | Visa, Passport & Work Permit",
   metaDescription:
     "Trusted Visa Assistance, Passport Services, Work Permits and Immigration Consultation.",

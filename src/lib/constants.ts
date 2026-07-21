@@ -18,10 +18,11 @@ export const SITE = {
   },
   workingHours: "Mon – Sat: 10:00 AM – 7:00 PM",
   social: {
-    facebook: "https://facebook.com",
-    instagram: "https://instagram.com",
-    linkedin: "https://linkedin.com",
-    youtube: "https://youtube.com",
+    facebook: "https://www.facebook.com/share/1EeKmsyxB6/",
+    instagram: "https://www.instagram.com/a_s_visa_consultancy",
+    linkedin:
+      "https://www.linkedin.com/in/as-job-placement-visa-advisor-bba686423",
+    youtube: "",
   },
   mapEmbed:
     "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3456.8!2d77.708!3d29.472!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjnCsDI4JzE5LjIiTiA3N8KwNDInMjguOCJF!5e0!3m2!1sen!2sin!4v1700000000000",
@@ -209,6 +210,15 @@ export const COUNTRIES = [
       "https://images.unsplash.com/photo-1517935706615-2717063c2225?w=800&q=80",
   },
   {
+    slug: "united-states",
+    name: "USA",
+    code: "us",
+    description:
+      "Student, visitor, and work visa guidance for education and career growth in America.",
+    image:
+      "https://images.unsplash.com/photo-1485738422979-f5c462d49f74?w=800&q=80",
+  },
+  {
     slug: "united-kingdom",
     name: "United Kingdom",
     code: "gb",
@@ -227,13 +237,112 @@ export const COUNTRIES = [
       "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=800&q=80",
   },
   {
+    slug: "australia",
+    name: "Australia",
+    code: "au",
+    description:
+      "Study, skilled migration, and work visa support for Australia’s top cities.",
+    image:
+      "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?w=800&q=80",
+  },
+  {
+    slug: "new-zealand",
+    name: "New Zealand",
+    code: "nz",
+    description:
+      "Student and work visa pathways in one of the world’s most livable countries.",
+    image:
+      "https://images.unsplash.com/photo-1507699622108-4be3abd695ad?w=800&q=80",
+  },
+  {
+    slug: "ireland",
+    name: "Ireland",
+    code: "ie",
+    description:
+      "Study and employment visa options in Europe’s fast-growing tech and business hub.",
+    image:
+      "https://images.unsplash.com/photo-1549918864-48ac978761a4?w=800&q=80",
+  },
+  {
+    slug: "france",
+    name: "France",
+    code: "fr",
+    description:
+      "Student, tourist, and long-stay visa assistance for France and Schengen travel.",
+    image:
+      "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&q=80",
+  },
+  {
+    slug: "italy",
+    name: "Italy",
+    code: "it",
+    description:
+      "Work permit and study visa support for Italy’s growing overseas job market.",
+    image:
+      "https://images.unsplash.com/photo-1515542622106-78bda8ba0e5b?w=800&q=80",
+  },
+  {
+    slug: "spain",
+    name: "Spain",
+    code: "es",
+    description:
+      "Tourist, student, and work visa guidance for Spain and Southern Europe.",
+    image:
+      "https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=800&q=80",
+  },
+  {
+    slug: "portugal",
+    name: "Portugal",
+    code: "pt",
+    description:
+      "Work and residence pathways with rising demand across hospitality and services.",
+    image:
+      "https://images.unsplash.com/photo-1555881400-74d7acaacd8b?w=800&q=80",
+  },
+  {
+    slug: "netherlands",
+    name: "Netherlands",
+    code: "nl",
+    description:
+      "Highly skilled migrant and study visa support for the Netherlands.",
+    image:
+      "https://images.unsplash.com/photo-1534351590666-13e3e96b5017?w=800&q=80",
+  },
+  {
+    slug: "belgium",
+    name: "Belgium",
+    code: "be",
+    description:
+      "Work and Schengen visa assistance for Belgium’s business and EU institutions hub.",
+    image:
+      "https://images.unsplash.com/photo-1491557345352-5929e343eb89?w=800&q=80",
+  },
+  {
+    slug: "austria",
+    name: "Austria",
+    code: "at",
+    description:
+      "Job seeker and employment visa support for Austria’s skilled workforce needs.",
+    image:
+      "https://images.unsplash.com/photo-1609856878074-cf31e21ccb6b?w=800&q=80",
+  },
+  {
+    slug: "switzerland",
+    name: "Switzerland",
+    code: "ch",
+    description:
+      "Visit and work-related visa guidance for Switzerland’s premium job market.",
+    image:
+      "https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?w=800&q=80",
+  },
+  {
     slug: "poland",
     name: "Poland",
     code: "pl",
     description:
       "Affordable work and study options with growing demand for skilled professionals.",
     image:
-      "https://images.unsplash.com/photo-1516550893923-42d28e5677af?w=800&q=80",
+      "https://images.unsplash.com/photo-1523995462485-3d171b5c8fa9?w=800&q=80",
   },
   {
     slug: "romania",
@@ -242,7 +351,97 @@ export const COUNTRIES = [
     description:
       "Work permit opportunities with competitive packages across multiple sectors.",
     image:
-      "https://images.unsplash.com/photo-1555881400-74d7acaacd8b?w=800&q=80",
+      "https://images.unsplash.com/photo-1584646098378-0874589d76b1?w=800&q=80",
+  },
+  {
+    slug: "czech-republic",
+    name: "Czech Republic",
+    code: "cz",
+    description:
+      "Employment and study visa options in Central Europe’s thriving job market.",
+    image:
+      "https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=800&q=80",
+  },
+  {
+    slug: "hungary",
+    name: "Hungary",
+    code: "hu",
+    description:
+      "Work and study pathways with strong demand across industry and services.",
+    image:
+      "https://images.unsplash.com/photo-1605649487212-47bdab064df7?w=800&q=80",
+  },
+  {
+    slug: "croatia",
+    name: "Croatia",
+    code: "hr",
+    description:
+      "Seasonal and long-term work permit support across hospitality and tourism.",
+    image:
+      "https://images.unsplash.com/photo-1555990793-da11153b2473?w=800&q=80",
+  },
+  {
+    slug: "malta",
+    name: "Malta",
+    code: "mt",
+    description:
+      "Europe work permit and job placement opportunities in Malta’s growing market.",
+    image:
+      "https://images.unsplash.com/photo-1601581875309-fafbf2d3ed3a?w=800&q=80",
+  },
+  {
+    slug: "finland",
+    name: "Finland",
+    code: "fi",
+    description:
+      "Work and study visa guidance for Finland’s high-demand skilled sectors.",
+    image:
+      "https://images.unsplash.com/photo-1534430480872-3498386e7856?w=800&q=80",
+  },
+  {
+    slug: "sweden",
+    name: "Sweden",
+    code: "se",
+    description:
+      "Work permit and skilled migration support for Sweden’s innovation-driven economy.",
+    image:
+      "https://images.unsplash.com/photo-1509356843151-3e7d96241e11?w=800&q=80",
+  },
+  {
+    slug: "norway",
+    name: "Norway",
+    code: "no",
+    description:
+      "Employment visa assistance for Norway’s strong wages and quality of life.",
+    image:
+      "https://images.unsplash.com/photo-1527004013197-933c4bb611b3?w=800&q=80",
+  },
+  {
+    slug: "denmark",
+    name: "Denmark",
+    code: "dk",
+    description:
+      "Work and study visa options in Denmark’s progressive and high-paying market.",
+    image:
+      "https://images.unsplash.com/photo-1494522358652-f30e61a60313?w=800&q=80",
+  },
+  {
+    slug: "greece",
+    name: "Greece",
+    code: "gr",
+    description:
+      "Tourist, seasonal work, and long-stay visa support for Greece.",
+    image:
+      "https://images.unsplash.com/photo-1555993539-1732b0258235?w=800&q=80",
+  },
+  {
+    slug: "turkey",
+    name: "Turkey",
+    code: "tr",
+    description:
+      "Visit, business, and work-related visa assistance for Turkey.",
+    image:
+      "https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?w=800&q=80",
   },
   {
     slug: "saudi-arabia",
@@ -281,6 +480,24 @@ export const COUNTRIES = [
       "https://images.unsplash.com/photo-1578895101408-1a36b834405b?w=800&q=80",
   },
   {
+    slug: "kuwait",
+    name: "Kuwait",
+    code: "kw",
+    description:
+      "Gulf employment and visit visa support for Kuwait’s job market.",
+    image:
+      "https://images.unsplash.com/photo-1580674684081-7617fbf3d745?w=800&q=80",
+  },
+  {
+    slug: "bahrain",
+    name: "Bahrain",
+    code: "bh",
+    description:
+      "Work and visit visa services for Bahrain’s finance and hospitality sectors.",
+    image:
+      "https://images.unsplash.com/photo-1578895101408-1a36b834405b?w=800&q=80",
+  },
+  {
     slug: "malaysia",
     name: "Malaysia",
     code: "my",
@@ -288,6 +505,33 @@ export const COUNTRIES = [
       "Student, tourist, and employment visa options in Southeast Asia’s vibrant hub.",
     image:
       "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?w=800&q=80",
+  },
+  {
+    slug: "singapore",
+    name: "Singapore",
+    code: "sg",
+    description:
+      "Visit and employment-related visa guidance for Singapore’s global hub.",
+    image:
+      "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=800&q=80",
+  },
+  {
+    slug: "japan",
+    name: "Japan",
+    code: "jp",
+    description:
+      "Student and work visa pathways for Japan’s skilled and hospitality sectors.",
+    image:
+      "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&q=80",
+  },
+  {
+    slug: "south-korea",
+    name: "South Korea",
+    code: "kr",
+    description:
+      "Study and employment visa support for South Korea’s growing opportunities.",
+    image:
+      "https://images.unsplash.com/photo-1517154421773-0529f29ea451?w=800&q=80",
   },
 ] as const;
 

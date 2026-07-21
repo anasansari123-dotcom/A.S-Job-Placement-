@@ -239,7 +239,7 @@ export function organizationJsonLd() {
           "Umrah Visa",
           "GAMCA Appointment",
         ],
-        sameAs: Object.values(SITE.social),
+        sameAs: Object.values(SITE.social).filter(Boolean),
         contactPoint: {
           "@type": "ContactPoint",
           telephone: SITE.phone,

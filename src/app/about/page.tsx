@@ -1,4 +1,5 @@
 import { CTA } from "@/components/home/CTA";
+import { OfficeReel } from "@/components/home/OfficeReel";
 import { TrustBadges } from "@/components/home/TrustBadges";
 import { AnimatedCounter } from "@/components/shared/AnimatedCounter";
 import { JsonLd } from "@/components/shared/JsonLd";
@@ -8,7 +9,7 @@ import { PageHero } from "@/components/shared/PageHero";
 import { Card } from "@/components/ui/Card";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { SITE, STATS, TEAM, VALUES } from "@/lib/constants";
+import { SITE, STATS, VALUES } from "@/lib/constants";
 import { PAGE_SEO, breadcrumbJsonLd, buildPageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -188,29 +189,7 @@ export default function AboutPage() {
         </Container>
       </section>
 
-      <section className="section-padding bg-surface dark:bg-navy-800/40">
-        <Container>
-          <SectionHeading eyebrow="Team" title="Professional Experts" />
-          <Stagger className="grid gap-8 md:grid-cols-3">
-            {TEAM.map((m) => (
-              <StaggerItem key={m.name}>
-                <Card className="overflow-hidden p-0 text-center">
-                  <div className="relative aspect-square">
-                    <Image src={m.image} alt={m.name} fill className="object-cover" />
-                  </div>
-                  <div className="p-5">
-                    <h3 className="font-display font-semibold text-navy dark:text-white">
-                      {m.name}
-                    </h3>
-                    <p className="text-sm text-gold">{m.role}</p>
-                  </div>
-                </Card>
-              </StaggerItem>
-            ))}
-          </Stagger>
-        </Container>
-      </section>
-
+      <OfficeReel />
       <OfficeGallery />
       <TrustBadges />
       <CTA />

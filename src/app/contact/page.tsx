@@ -118,16 +118,19 @@ export default function ContactPage() {
               <MessageCircle className="h-4 w-4" /> WhatsApp Us
             </Button>
             {[
-              { icon: Facebook, href: SITE.social.facebook },
-              { icon: Instagram, href: SITE.social.instagram },
-              { icon: Linkedin, href: SITE.social.linkedin },
-              { icon: Youtube, href: SITE.social.youtube },
-            ].map(({ icon: Icon, href }) => (
+              { icon: Facebook, href: SITE.social.facebook, label: "Facebook" },
+              { icon: Instagram, href: SITE.social.instagram, label: "Instagram" },
+              { icon: Linkedin, href: SITE.social.linkedin, label: "LinkedIn" },
+              { icon: Youtube, href: SITE.social.youtube, label: "YouTube" },
+            ]
+              .filter(({ href }) => Boolean(href))
+              .map(({ icon: Icon, href, label }) => (
               <a
-                key={href}
+                key={label}
                 href={href}
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label={label}
                 className="flex h-11 w-11 items-center justify-center rounded-xl border border-navy/10 text-navy transition hover:border-gold hover:text-gold dark:text-white"
               >
                 <Icon className="h-5 w-5" />
